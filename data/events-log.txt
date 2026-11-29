@@ -1,36 +1,35 @@
 тегля събитията…
-   страница 1 → 1000 от 2515
-   страница 2 → 1000 от 2515
-   страница 3 → 515 от 2515
-   общо изтеглени: 2515
-тегля 697 зали по идентификатор…
+   страница 1 → 1000 от 2339
+   страница 2 → 1000 от 2339
+   страница 3 → 339 от 2339
+   общо изтеглени: 2339
+тегля 645 зали по идентификатор…
    зали 0–40 → 38
-   зали 40–80 → 34
+   зали 40–80 → 36
    зали 80–120 → 37
-   зали 120–160 → 35
+   зали 120–160 → 37
    зали 160–200 → 40
    зали 200–240 → 38
    зали 240–280 → 37
-   зали 280–320 → 39
-   зали 320–360 → 39
-   зали 360–400 → 36
-   зали 400–440 → 36
-   зали 440–480 → 36
-   зали 480–520 → 40
-   зали 520–560 → 34
-   зали 560–600 → 36
-   зали 600–640 → 38
-   зали 640–680 → 38
-   зали 680–697 → 16
-   намерени: 647
-общо събития: 300 · с разпозната зала: 279
-големи (1000+ души): 15
-   2026-11-28 14:00 → 23:00 · Volkshaus Zürich · Whisky & Music Festival Zürich 202
-   2026-11-28 14:30 → ? · Theater 11 · Romeo & Julia - Liebe ist alles
-   2026-11-28 15:00 → ? · Volkshaus Zürich · Egy életünk: Borbély Alexandra & N
-   2026-11-28 15:30 → 16:30 · Volkshaus Zürich · Masterclass mit Claudio Bernasconi
-   2026-11-28 17:00 → 17:50 · Volkshaus · Teeling Masterclass @ Whisky & Mus
-   2026-11-28 18:30 → 19:45 · Volkshaus Zürich · MASTERCLASS – Ardnahoe Islay Singl
-   2026-11-28 19:00 → 02:00 · Komplex 457 · QYSH E DON SHOQNIA - ALBANIAN NIGH
-   2026-11-28 19:30 → 21:30 · Tonhalle Zürich · Camerata Zürich: Licht(t)räume
-записан data/events.json: 84795 байта
+   зали 280–320 → 38
+   зали 320–360 → 36
+   зали 360–400 → 38
+   зали 400–440 → 38
+   зали 440–480 → 34
+   зали 480–520 → 35
+   зали 520–560 → 39
+   зали 560–600 → 37
+   зали 600–640 → 37
+   зали 640–645 → 5
+   намерени: 600
+общо събития: 300 · с разпозната зала: 287
+големи (1000+ души): 9
+   2026-11-29 08:00 → 16:30 · Kongresshaus Zürich · INTERNATIONALE UHREN & SCHMUCK MES
+   2026-11-29 13:30 → ? · Theater 11 · Romeo & Julia - Liebe ist alles
+   2026-11-29 18:00 → 20:00 · Hallenstadion · DR. MICHAEL TSOKOS Phänomen Forens
+   2026-11-29 18:30 → ? · Theater 11 · Romeo & Julia - Liebe ist alles
+   2026-11-29 20:00 → 23:00 · x-tra Musikcafé · Alchemists (CH) + Cevret (CH) @ X-
+   2026-11-30 19:00 → 22:30 · Hallenstadion · Papa Roach
+   2026-11-30 20:00 → 22:30 · x-tra Musikcafé · KONTRAVOID (US) Fall Tour 2026
+   2026-12-01 18:45 → 22:45 · Komplex 457 · Accept
+записан data/events.json: 86206 байта
