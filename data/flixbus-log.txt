@@ -6,38 +6,39 @@
   известни спирки: 5
   --- суров запис ---
   ключове: ['arrival', 'available', 'departure', 'duration', 'intermediate_stations_count', 'legs', 'messages', 'price', 'provider', 'remaining', 'restrictions', 'status', 'transfer_type', 'transfer_type_key', 'uid']
-  arrival: {"date": "2026-12-08T15:55:00+01:00", "city_id": "40d8fa3c-8646-11e6-9066-549f350fcb0c", "station_id": "dcbab299-9603-11e6-9066-549f350fcb0c"}
+  arrival: {"date": "2026-12-09T03:35:00+01:00", "city_id": "40d8fa3c-8646-11e6-9066-549f350fcb0c", "station_id": "dcbab299-9603-11e6-9066-549f350fcb0c"}
   leg[-1] ключове: ['amenities', 'arrival', 'brand_id', 'cheapest_seat', 'departure', 'is_marketplace', 'layout_configuration', 'means_of_transport', 'operator_id', 'ride_id', 'seat_types', 'sub_brand_id', 'vehicle_details']
-  leg[-1].arrival: {"date": "2026-12-08T15:55:00+01:00", "city_id": "40d8fa3c-8646-11e6-9066-549f350fcb0c", "station_id": "dcbab299-9603-11e6-9066-549f350fcb0c"}
+  leg[-1].arrival: {"date": "2026-12-09T03:35:00+01:00", "city_id": "40d8fa3c-8646-11e6-9066-549f350fcb0c", "station_id": "dcbab299-9603-11e6-9066-549f350fcb0c"}
   -------------------
-Milan        → 7 курса
-Munich       → 4 курса
-Stuttgart    → 4 курса
-Frankfurt    → 5 курса
-Paris        → 3 курса
-Lyon         → 5 курса
-Vienna       → 7 курса
-Prague       → 10 курса
-Berlin       → 11 курса
-Belgrade     → 3 курса
-Zagreb       → 5 курса
-Ljubljana    → 8 курса
-Budapest     → 10 курса
-Amsterdam    → 7 курса
-Brussels     → 4 курса
-Barcelona    → 7 курса
-Venice       → 8 курса
-Florence     → 7 курса
-Turin        → 9 курса
-Sarajevo     → 5 курса
-Skopje       → 3 курса
-Sofia        → 1 курса
-общо пристигащи: 70
-   Zurich                 70
+Milan        → 2 курса
+Munich       → 2 курса
+Stuttgart    → 2 курса
+Frankfurt    → 1 курса
+Paris        → 1 курса
+Lyon         → 1 курса
+Vienna       → 2 курса
+Prague       → 3 курса
+Berlin       → 6 курса
+Belgrade     → 2 курса
+Zagreb       → 0 курса
+Ljubljana    → 1 курса
+Budapest     → 1 курса
+Amsterdam    → 2 курса
+Brussels     → 0 курса
+Barcelona    → 3 курса
+Venice       → 2 курса
+Florence     → 2 курса
+Turin        → 1 курса
+Sarajevo     → 0 курса
+Skopje       → 1 курса
+    неуспех: HTTPError HTTP Error 400: Bad Request
+Sofia        → 0 курса
+общо пристигащи: 29
+   Zurich                 29
 различни station_id в отговорите:
-   dcbab299  Zurich                       133
-   12:10 Stuttgart → Zurich
-   12:50 Stuttgart → Zurich
-   13:25 Munich → Zurich
-   14:50 Munich → Zurich
-записан data/flixbus.json: 8969 байта
+   dcbab299  Zurich                       35
+   03:30 Stuttgart → Zurich
+   03:35 Milan → Zurich
+   05:10 Milan → Zurich
+   07:00 Frankfurt → Zurich
+записан data/flixbus.json: 3772 байта
