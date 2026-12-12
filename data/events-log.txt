@@ -1,31 +1,29 @@
 тегля събитията…
-   страница 1 → 1000 от 2070
-   страница 2 → 1000 от 2070
-   страница 3 → 70 от 2070
-   общо изтеглени: 2070
-тегля 508 зали по идентификатор…
-   зали 0–40 → 38
-   зали 40–80 → 38
-   зали 80–120 → 37
-   зали 120–160 → 35
-   зали 160–200 → 39
-   зали 200–240 → 39
-   зали 240–280 → 36
+   страница 1 → 1000 от 1964
+   страница 2 → 964 от 1964
+   общо изтеглени: 1964
+тегля 478 зали по идентификатор…
+   зали 0–40 → 40
+   зали 40–80 → 39
+   зали 80–120 → 38
+   зали 120–160 → 39
+   зали 160–200 → 35
+   зали 200–240 → 40
+   зали 240–280 → 37
    зали 280–320 → 39
-   зали 320–360 → 39
-   зали 360–400 → 36
-   зали 400–440 → 38
-   зали 440–480 → 36
-   зали 480–508 → 24
-   намерени: 474
-общо събития: 300 · с разпозната зала: 286
-големи (1000+ души): 12
-   2026-12-11 19:30 → ? · Theater 11 · MUMMENSCHANZ - Adieu!
-   2026-12-11 22:00 → 04:00 · Kaufleuten Club · No Diggity / 30+ Hip Hop RnB / Kau
-   2026-12-12 10:30 → 16:00 · Opernhaus Zürich · Weihnachts-Fotoshooting für Famili
-   2026-12-12 14:30 → ? · Theater 11 · MUMMENSCHANZ - Adieu!
-   2026-12-12 15:15 → 17:00 · Opernhaus Zürich · CHRISTMAS COMMUNITY GATHERING
+   зали 320–360 → 36
+   зали 360–400 → 38
+   зали 400–440 → 36
+   зали 440–478 → 35
+   намерени: 452
+общо събития: 300 · с разпозната зала: 289
+големи (1000+ души): 9
    2026-12-12 18:45 → 22:35 · Komplex 457 · Avatar
-   2026-12-12 19:00 → 20:15 · Volkshaus Zürich · Rachmaninoff: Complete Works for C
    2026-12-12 19:00 → 21:00 · Volkshaus Zürich · Rachmaninow: Sämtliche Werke für V
-записан data/events.json: 84578 байта
+   2026-12-12 19:30 → ? · Theater 11 · MUMMENSCHANZ - Adieu!
+   2026-12-12 21:00 → 22:15 · Volkshaus Zürich · ABBA Hits by Mystery Ensemble
+   2026-12-12 21:00 → 23:00 · Volkshaus Zürich · ABBA Hits von Mystery Ensemble
+   2026-12-12 22:00 → 05:00 · Kaufleuten Club · MESTIZA presents SACRO
+   2026-12-13 10:30 → 16:00 · Opernhaus Zürich · Weihnachts-Fotoshooting für Famili
+   2026-12-13 12:00 → 16:00 · Opernhaus Zürich · THE CHRISTMAS TREE — Creative Chri
+записан data/events.json: 85746 байта
