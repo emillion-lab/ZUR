@@ -10,4 +10,4 @@
 тегля пристигащи: Zürich, Bahnhof Enge
 тегля пристигащи: Zürich, Carparkplatz Sihlquai
 общо пристигащи: 86 · влак 40 · трамвай 40 · автобус 6 · международни 0
-записан data/transport.json: 9902 байта
+записан data/transport.json: 10108 байта
