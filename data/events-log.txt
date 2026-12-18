@@ -1,9 +1,9 @@
 тегля събитията…
-   страница 1 → 1000 от 2552
-   страница 2 → 1000 от 2552
-   страница 3 → 552 от 2552
-   общо изтеглени: 2552
-тегля 377 зали по идентификатор…
+   страница 1 → 1000 от 2521
+   страница 2 → 1000 от 2521
+   страница 3 → 521 от 2521
+   общо изтеглени: 2521
+тегля 374 зали по идентификатор…
    зали 0–40 → 35
    зали 40–80 → 40
    зали 80–120 → 40
@@ -13,14 +13,15 @@
    зали 240–280 → 40
    зали 280–320 → 40
    зали 320–360 → 40
-   зали 360–377 → 17
-   намерени: 372
+   зали 360–374 → 14
+   намерени: 369
 общо събития: 300 · с разпозната зала: 300
-големи (1000+ души): 6
-   2026-12-17 12:15 → 14:15 · Tonhalle Zürich · Jan Willem de Vriend & Kebyart Sax
-   2026-12-17 19:30 → ? · Theater 11 · Der Geist der Weihnacht
+големи (1000+ души): 7
    2026-12-18 17:00 → 19:00 · Opernhaus Zürich · Weihnachts-Fotoshooting für Famili
    2026-12-18 19:30 → ? · Theater 11 · Der Geist der Weihnacht
    2026-12-18 22:00 → 04:00 · Kaufleuten Club · SEMESTER END PARTY BY STUDENT.ZH
    2026-12-18 22:00 → 05:00 · Kaufleuten Club · Chris Stassy
-записан data/events.json: 87264 байта
+   2026-12-19 13:00 → 18:00 · Opernhaus Zürich · Weihnachts-Fotoshooting für Famili
+   2026-12-19 14:00 → 16:00 · Opernhaus Zürich · silent reading rave @ Opernhaus (S
+   2026-12-19 14:30 → ? · Theater 11 · Der Geist der Weihnacht
+записан data/events.json: 87800 байта
