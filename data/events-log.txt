@@ -1,9 +1,9 @@
 тегля събитията…
-   страница 1 → 1000 от 2495
-   страница 2 → 1000 от 2495
-   страница 3 → 495 от 2495
-   общо изтеглени: 2495
-тегля 368 зали по идентификатор…
+   страница 1 → 1000 от 2397
+   страница 2 → 1000 от 2397
+   страница 3 → 397 от 2397
+   общо изтеглени: 2397
+тегля 349 зали по идентификатор…
    зали 0–40 → 35
    зали 40–80 → 40
    зали 80–120 → 40
@@ -12,17 +12,15 @@
    зали 200–240 → 40
    зали 240–280 → 40
    зали 280–320 → 40
-   зали 320–360 → 40
-   зали 360–368 → 8
-   намерени: 363
+   зали 320–349 → 29
+   намерени: 344
 общо събития: 300 · с разпозната зала: 300
-големи (1000+ души): 9
-   2026-12-19 13:00 → 18:00 · Opernhaus Zürich · Weihnachts-Fotoshooting für Famili
-   2026-12-19 14:00 → 16:00 · Opernhaus Zürich · silent reading rave @ Opernhaus (S
-   2026-12-19 14:30 → ? · Theater 11 · Der Geist der Weihnacht
-   2026-12-19 19:30 → ? · Theater 11 · Der Geist der Weihnacht
-   2026-12-19 21:00 → 06:00 · Hallenstadion · Verknipt Stadion - Switzerland’s b
-   2026-12-19 23:00 → 04:00 · Komplex 457 · LEGACY Closing - biggest Trap & Ra
-   2026-12-19 23:00 → 05:00 · Kaufleuten Club · ADAM TEN
+големи (1000+ души): 7
    2026-12-20 13:30 → ? · Theater 11 · Der Geist der Weihnacht
-записан data/events.json: 87563 байта
+   2026-12-20 14:00 → 18:00 · Opernhaus Zürich · Weihnachts-Fotoshooting für Famili
+   2026-12-20 16:00 → 18:00 · Yonex Badmintonhalle · ZFG Sunday Smashes -Social Badmint
+   2026-12-20 17:00 → ? · Tonhalle Zürich · Schweizer Jugendchor - Händels Mes
+   2026-12-20 20:00 → 01:00 · x-tra Musikcafé · HECHT – Weihnachten 2026
+   2026-12-21 17:30 → ? · Tonhalle Zürich · Weihnachten mit Mozart
+   2026-12-21 19:30 → ? · Theater 11 · Der Geist der Weihnacht
+записан data/events.json: 89046 байта
