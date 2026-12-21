@@ -1,9 +1,9 @@
 тегля събитията…
-   страница 1 → 1000 от 2397
-   страница 2 → 1000 от 2397
-   страница 3 → 397 от 2397
-   общо изтеглени: 2397
-тегля 349 зали по идентификатор…
+   страница 1 → 1000 от 2346
+   страница 2 → 1000 от 2346
+   страница 3 → 346 от 2346
+   общо изтеглени: 2346
+тегля 333 зали по идентификатор…
    зали 0–40 → 35
    зали 40–80 → 40
    зали 80–120 → 40
@@ -12,15 +12,13 @@
    зали 200–240 → 40
    зали 240–280 → 40
    зали 280–320 → 40
-   зали 320–349 → 29
-   намерени: 344
+   зали 320–333 → 13
+   намерени: 328
 общо събития: 300 · с разпозната зала: 300
-големи (1000+ души): 7
-   2026-12-20 13:30 → ? · Theater 11 · Der Geist der Weihnacht
-   2026-12-20 14:00 → 18:00 · Opernhaus Zürich · Weihnachts-Fotoshooting für Famili
-   2026-12-20 16:00 → 18:00 · Yonex Badmintonhalle · ZFG Sunday Smashes -Social Badmint
-   2026-12-20 17:00 → ? · Tonhalle Zürich · Schweizer Jugendchor - Händels Mes
-   2026-12-20 20:00 → 01:00 · x-tra Musikcafé · HECHT – Weihnachten 2026
+големи (1000+ души): 5
    2026-12-21 17:30 → ? · Tonhalle Zürich · Weihnachten mit Mozart
    2026-12-21 19:30 → ? · Theater 11 · Der Geist der Weihnacht
-записан data/events.json: 89046 байта
+   2026-12-22 19:30 → ? · Theater 11 · Der Geist der Weihnacht
+   2026-12-22 19:30 → 21:45 · Tonhalle Zürich · Die grosse Weihnachtsgala
+   2026-12-23 18:30 → ? · Theater 11 · Der Geist der Weihnacht
+записан data/events.json: 88659 байта
