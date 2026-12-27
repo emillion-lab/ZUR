@@ -1,4 +1,27 @@
 тегля събитията…
-    неуспех: HTTPError HTTP Error 403: Forbidden <!doctype html><meta charset="utf-8"><meta name=viewport content="width=device-width, initial-scale=1"><title>403</title>403 Forbidden
-   общо изтеглени: 0
-НИЩО НЕ СЕ ИЗТЕГЛИ — не презаписвам стария файл
+   страница 1 → 1000 от 2884
+   страница 2 → 1000 от 2884
+   страница 3 → 884 от 2884
+   общо изтеглени: 2884
+тегля 417 зали по идентификатор…
+   зали 0–40 → 40
+   зали 40–80 → 40
+   зали 80–120 → 40
+   зали 120–160 → 39
+   зали 160–200 → 40
+   зали 200–240 → 40
+   зали 240–280 → 39
+   зали 280–320 → 39
+   зали 320–360 → 39
+   зали 360–400 → 40
+   зали 400–417 → 17
+   намерени: 413
+общо събития: 300 · с разпозната зала: 300
+големи (1000+ души): 6
+   2026-12-27 13:30 → ? · Theater 11 · Der Geist der Weihnacht
+   2026-12-27 18:00 → 20:30 · Tonhalle Zürich · Die Grosse Giuseppe Verdi Gala
+   2026-12-27 18:00 → 20:30 · Tonhalle Zürich · Die grosse Giuseppe Verdi Gala
+   2026-12-27 23:00 → 05:00 · Kaufleuten Club · SUNDAYZ
+   2026-12-28 19:30 → 23:00 · Theater 11 · The harlem gospel singers
+   2026-12-28 19:30 → ? · Theater 11 · The Harlem Gospel Singers
+записан data/events.json: 91673 байта
